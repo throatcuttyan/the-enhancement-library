@@ -1,5 +1,7 @@
 # THE FORMULA — THE ENHANCEMENT LIBRARY
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25544508.svg)](https://doi.org/10.5281/zenodo.25544508)
+
 **Every way humans have found to make a human better — collected, graded, and open**
 
 Built Dec 22, 2026, from Shane's question. It started with a pattern anyone can see: people at the top of large technical institutions who seem to know everything — fluent in language after language, running enormous systems, still sharp after decades at the top. No human "just gets that smart." So what is the formula that builds people like that?
